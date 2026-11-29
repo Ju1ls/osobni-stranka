@@ -1,7 +1,7 @@
 :root {
   color-scheme: light dark;
 
-  --bg: #faf5ff;
+  --bg: #f3e8ff;
   --surface: rgba(255, 255, 255, 0.72);
   --surface-solid: #ffffff;
   --text: #1e1b4b;
@@ -174,9 +174,9 @@ nav ul {
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #000000;
-    --surface: rgba(24, 16, 48, 0.72);
-    --surface-solid: #181030;
+    --bg: #181030;
+    --surface: rgba(0, 0, 0, 0.92);
+    --surface-solid: #000000;
     --text: #f3effb;
     --accent: #a78bfa;
     --accent-text: #000000;
@@ -187,6 +187,8 @@ nav ul {
 @media (prefers-contrast: more) {
   :root {
     --bg: #ffffff;
+    --surface: #ffffff;
+    --surface-solid: #ffffff;
     --text: #000000;
     --accent: #4c1d95;
     --accent-text: #ffffff;
@@ -220,7 +222,8 @@ nav ul {
 
 @media (prefers-contrast: more) and (prefers-color-scheme: dark) {
   :root {
-    --bg: #000000;
+    --surface: #000000;
+    --surface-solid: #000000;
     --text: #ffffff;
     --accent: #d8b4fe;
     --accent-text: #000000;
