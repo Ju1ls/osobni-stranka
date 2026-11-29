@@ -251,5 +251,23 @@ nav ul {
 }
 
 @media (forced-colors: active) {
-  /* TODO */
+  .card,
+  table,
+  th,
+  td {
+    border: 0.125rem solid CanvasText;
+  }
+
+  .skip-link {
+    border: 0.125rem solid ButtonText;
+    background-color: ButtonFace;
+    color: ButtonText;
+  }
+
+  :focus-visible,
+  #obsah:focus,
+  .skip-link:focus {
+    outline: 0.2rem solid Highlight;
+    outline-offset: 0.2rem;
+  }
 }
