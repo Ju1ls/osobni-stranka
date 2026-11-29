@@ -1,9 +1,11 @@
 :root {
-  --bg: #000000;
-  --text: #f3effb;
-  --accent: #a78bfa;
-  --accent-text: #000000;
-  --focus-ring: #f5d0fe;
+  color-scheme: light dark;
+
+  --bg: #faf5ff;
+  --text: #1e1b4b;
+  --accent: #6d28d9;
+  --accent-text: #ffffff;
+  --focus-ring: #6d28d9;
 }
 
 *,
@@ -130,7 +132,11 @@ nav ul {
 
 @media (prefers-color-scheme: dark) {
   :root {
-    /* TODO */
+    --bg: #000000;
+    --text: #f3effb;
+    --accent: #a78bfa;
+    --accent-text: #000000;
+    --focus-ring: #a78bfa;
   }
 }
 
