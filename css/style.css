@@ -2,6 +2,8 @@
   color-scheme: light dark;
 
   --bg: #faf5ff;
+  --surface: rgba(255, 255, 255, 0.72);
+  --surface-solid: #ffffff;
   --text: #1e1b4b;
   --accent: #6d28d9;
   --accent-text: #ffffff;
@@ -74,6 +76,11 @@ footer {
   margin-inline: auto;
 }
 
+main {
+  display: grid;
+  gap: 2.5rem;
+}
+
 nav ul {
   list-style: none;
   margin: 0;
@@ -101,6 +108,10 @@ nav ul {
 }
 
 .card {
+  padding: 1.25rem;
+  background-color: var(--surface);
+  -webkit-backdrop-filter: blur(0.5rem);
+  backdrop-filter: blur(0.5rem);
   transition: transform 0.2s ease;
 }
 
@@ -164,6 +175,8 @@ nav ul {
 @media (prefers-color-scheme: dark) {
   :root {
     --bg: #000000;
+    --surface: rgba(24, 16, 48, 0.72);
+    --surface-solid: #181030;
     --text: #f3effb;
     --accent: #a78bfa;
     --accent-text: #000000;
@@ -230,7 +243,11 @@ nav ul {
 }
 
 @media (prefers-reduced-transparency: reduce) {
-  /* TODO */
+  .card {
+    background-color: var(--surface-solid);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
 }
 
 @media (forced-colors: active) {
