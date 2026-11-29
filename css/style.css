@@ -141,7 +141,47 @@ nav ul {
 }
 
 @media (prefers-contrast: more) {
-  /* TODO */
+  :root {
+    --bg: #ffffff;
+    --text: #000000;
+    --accent: #4c1d95;
+    --accent-text: #ffffff;
+    --focus-ring: #000000;
+  }
+
+  * {
+    background-image: none !important;
+  }
+
+  a {
+    text-decoration: underline;
+    text-decoration-thickness: 0.125rem;
+  }
+
+  .card,
+  table,
+  th,
+  td {
+    border: 0.125rem solid currentColor;
+  }
+
+  .site-header {
+    border-bottom: 0.1875rem solid currentColor;
+  }
+
+  footer {
+    border-top: 0.1875rem solid currentColor;
+  }
+}
+
+@media (prefers-contrast: more) and (prefers-color-scheme: dark) {
+  :root {
+    --bg: #000000;
+    --text: #ffffff;
+    --accent: #d8b4fe;
+    --accent-text: #000000;
+    --focus-ring: #ffffff;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
