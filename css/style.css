@@ -1,3 +1,4 @@
+/* Variables */
 :root {
   color-scheme: light dark;
 
@@ -37,6 +38,7 @@ img {
   height: auto;
 }
 
+/* Links, skip-link, and focus */
 a {
   color: var(--accent);
   transition: color 0.2s ease, opacity 0.2s ease;
@@ -60,16 +62,13 @@ a:hover {
   top: 1rem;
 }
 
-:focus-visible {
-  outline: 0.2rem solid var(--focus-ring);
-  outline-offset: 0.2rem;
-}
-
+:focus-visible,
 #obsah:focus {
   outline: 0.2rem solid var(--focus-ring);
   outline-offset: 0.2rem;
 }
 
+/* Main page layout */
 .site-header,
 main,
 footer {
@@ -88,8 +87,21 @@ main {
   gap: 2.5rem;
 }
 
-#o-mne img {
-  width: 100%;
+footer {
+  margin-top: 2.5rem;
+  padding-block: 1rem 2rem;
+  border-top: 1px solid var(--border-subtle);
+  text-align: center;
+}
+
+/* Navigation */
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
 }
 
 nav a {
@@ -102,39 +114,7 @@ nav a:hover {
   color: var(--accent);
 }
 
-nav ul {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-}
-
-footer {
-  margin-top: 2.5rem;
-  padding-block: 1rem 2rem;
-  border-top: 1px solid var(--border-subtle);
-  text-align: center;
-}
-
-@keyframes fade-in-up {
-  from {
-    opacity: 0;
-    transform: translateY(0.75rem);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.card,
-#projekty > h2,
-#dovednosti {
-  animation: fade-in-up 0.5s ease-out both;
-}
-
+/* Components */
 .card {
   padding: 1.25rem;
   background-color: var(--surface);
@@ -145,6 +125,10 @@ footer {
 
 .card:hover {
   transform: translateY(-0.2rem);
+}
+
+#o-mne img {
+  width: 100%;
 }
 
 #projekty {
@@ -175,6 +159,25 @@ thead th {
   color: var(--accent);
 }
 
+/* Animations */
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(0.75rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.card,
+#projekty > h2,
+#dovednosti {
+  animation: fade-in-up 0.5s ease-out both;
+}
+
+/* Media queries */
 @media (min-width: 40em) {
   nav ul {
     flex-direction: row;
@@ -212,7 +215,6 @@ thead th {
   }
 
   main {
-    display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 2.5rem;
   }
@@ -252,7 +254,8 @@ thead th {
     background-image: none !important;
   }
 
-  a {
+  a,
+  nav a {
     text-decoration: underline;
     text-decoration-thickness: 0.125rem;
   }
