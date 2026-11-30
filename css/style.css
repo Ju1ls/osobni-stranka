@@ -77,6 +77,12 @@ footer {
   margin-inline: auto;
 }
 
+.site-header {
+  padding-block: 1.5rem 1rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
 main {
   display: grid;
   gap: 2.5rem;
@@ -84,6 +90,16 @@ main {
 
 #o-mne img {
   width: 100%;
+}
+
+nav a {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+nav a:hover {
+  color: var(--accent);
 }
 
 nav ul {
