@@ -95,6 +95,13 @@ nav ul {
   gap: 0.5rem;
 }
 
+footer {
+  margin-top: 2.5rem;
+  padding-block: 1rem 2rem;
+  border-top: 1px solid var(--border-subtle);
+  text-align: center;
+}
+
 @keyframes fade-in-up {
   from {
     opacity: 0;
