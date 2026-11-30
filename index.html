@@ -24,9 +24,11 @@
   </header>
 
   <main id="obsah">
-
     <section id="o-mne" class="card" aria-labelledby="o-mne-nadpis">
-      <img src="img/banner.jpg" alt="">
+      <picture>
+        <source srcset="img/banner-dark.jpg" media="(prefers-color-scheme: dark)">
+        <img src="img/banner-light.jpg" alt="">
+      </picture>
       <h2 id="o-mne-nadpis">O mně</h2>
       <p>Programuji v Javě, učím se C# a baví mě stavět vlastní hardwarové projekty. Také ráda chodím na lezeckou stěnu.</p>
     </section>

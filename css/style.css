@@ -82,6 +82,10 @@ main {
   gap: 2.5rem;
 }
 
+#o-mne img {
+  width: 100%;
+}
+
 nav ul {
   list-style: none;
   margin: 0;
