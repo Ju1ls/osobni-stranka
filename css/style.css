@@ -48,6 +48,11 @@ a:hover {
   opacity: 0.8;
 }
 
+main a {
+  display: inline-block;
+  padding: 0.25rem 0;
+}
+
 .skip-link {
   position: absolute;
   top: -10rem;
@@ -85,6 +90,10 @@ footer {
 main {
   display: grid;
   gap: 2.5rem;
+}
+
+section { 
+  scroll-margin-top: 2rem; 
 }
 
 footer {
