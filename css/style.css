@@ -171,7 +171,7 @@ thead th {
 /* Animations */
 @keyframes fade-in-up {
   from {
-    opacity: 0;
+    opacity: 0.99;
     transform: translateY(0.75rem);
   }
   to {
