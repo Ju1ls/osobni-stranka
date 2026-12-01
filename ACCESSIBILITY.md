@@ -15,7 +15,9 @@ a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`)
 
 | Problém | Jak jsem ho našel | Oprava (commit) | Kritérium WCAG |
 | --- | --- | --- | --- |
-| Například: odkaz „Více“ bez popisu | WAVE | `a1b2c3d` | 2.4.4 |
+| Tři odkazy u projektů mají stejný text „Projekt lze najít na GitHubu.“ | WAVE (záložka Order) | `15d840e` | 2.4.4 |
+| Odkazy v textu mají výšku menší než 24 px | DevTools (inspekce prvků) | `cb48761` | 2.5.8 |
+| Po kliknutí na odkaz v navigaci je nadpis sekce nalepený na horní okraj okna | Test klávesnicí | `836c900` | 2.4.11 |
 
 ## Test media rules
 
@@ -71,48 +73,47 @@ Kritéria označená „nové“ přibyla ve verzi 2.2.
 
 | Kritérium | Název | Úroveň | Stav | Kde a jak / proč ne |
 | --- | --- | --- | --- | --- |
-| 2.1.1 | Keyboard | A | TODO | TODO |
-| 2.1.2 | No Keyboard Trap | A | TODO | TODO |
-| 2.1.4 | Character Key Shortcuts | A | TODO | TODO |
-| 2.2.1 | Timing Adjustable | A | TODO | TODO |
-| 2.2.2 | Pause, Stop, Hide | A | TODO | TODO |
-| 2.3.1 | Three Flashes or Below Threshold | A | TODO | TODO |
-| 2.4.1 | Bypass Blocks | A | TODO | TODO |
-| 2.4.2 | Page Titled | A | TODO | TODO |
+| 2.1.1 | Keyboard | A | Splněno | Všechny odkazy jsou plně ovladatelné klávesnicí |
+| 2.1.2 | No Keyboard Trap | A | Splněno | Fokus lze klávesnicí plynule přesouvat vpřed i vzad po celé stránce bez zaseknutí. |
+| 2.1.4 | Character Key Shortcuts | A | Nevztahuje se | Stránka nepoužívá žádné jednopísmenné klávesové zkratky. |
+| 2.2.1 | Timing Adjustable | A | Nevztahuje se | Na stránce nejsou žádné časové limity. |
+| 2.2.2 | Pause, Stop, Hide | A | Nevztahuje se | Na stránce není žádný automaticky běžící nebo blikající obsah. |
+| 2.3.1 | Three Flashes or Below Threshold | A | Splněno | Stránka neobsahuje žádné blikající prvky. |
+| 2.4.1 | Bypass Blocks | A | Splněno | Na začátku stránky je odkaz „Přejít na obsah“ (`.skip-link`) vedoucí na `#obsah`. |
+| 2.4.2 | Page Titled | A | Splněno | Element `<title>` obsahuje výstižný název stránky. |
 | 2.4.3 | Focus Order | A | Splněno | Pořadí zaměření 1–10 v záložce Order (WAVE) postupuje logicky od hlavičky po kontakt. |
-| 2.4.4 | Link Purpose (In Context) | A | TODO | TODO |
-| 2.4.5 | Multiple Ways | AA | TODO | TODO |
-| 2.4.6 | Headings and Labels | AA | TODO | TODO |
-| 2.4.7 | Focus Visible | AA | TODO | TODO |
-| 2.4.11 | Focus Not Obscured (Minimum) (nové) | AA | TODO | TODO |
-| 2.5.1 | Pointer Gestures | A | TODO | TODO |
-| 2.5.2 | Pointer Cancellation | A | TODO | TODO |
-| 2.5.3 | Label in Name | A | TODO | TODO |
-| 2.5.4 | Motion Actuation | A | TODO | TODO |
-| 2.5.7 | Dragging Movements (nové) | AA | TODO | TODO |
-| 2.5.8 | Target Size (Minimum) (nové) | AA | TODO | TODO |
-
+| 2.4.4 | Link Purpose (In Context) | A | Splněno | Všechny odkazy mají jasný a jednoznačný popis cíle (včetně opravených odkazů na GitHub u jednotlivých projektů). |
+| 2.4.5 | Multiple Ways | AA | Nevztahuje se | Jde o jednostránkovou prezentaci (single-page), nikoli sadu více propojených stránek. |
+| 2.4.6 | Headings and Labels | AA | Splněno | Nadpisy (`h1`–`h3`) výstižně popisují obsah jednotlivých sekcí a projektů. |
+| 2.4.7 | Focus Visible | AA | Splněno | Každý zaměřený prvek má výrazný fialový rámeček. |
+| 2.4.11 | Focus Not Obscured (Minimum) (nové) | AA | Splněno | Zaměřený prvek není zakrytý žádnou fixní lištou a sekce mají nastavený `scroll-margin-top`. |
+| 2.5.1 | Pointer Gestures | A | Nevztahuje se | Ovládání nevyžaduje žádná vícedotyková ani složitá gesta. |
+| 2.5.2 | Pointer Cancellation | A | Splněno | Odkazy se aktivují standardně až při uvolnění tlačítka myši/dotyku. |
+| 2.5.3 | Label in Name | A | Splněno | Viditelný text odkazů odpovídá jejich přístupnému názvu pro čtečky. |
+| 2.5.4 | Motion Actuation | A | Nevztahuje se | Stránka nevyužívá žádné funkce ovládané pohybem nebo nakláněním zařízení. |
+| 2.5.7 | Dragging Movements (nové) | AA | Nevztahuje se | Na stránce nejsou žádné prvky vyžadující tažení myší (drag-and-drop). |
+| 2.5.8 | Target Size (Minimum) (nové) | AA | Splněno | Odkazy mají dostatečnou klikací plochu splňující minimum 24 × 24 px. |
 ### 3 Understandable (srozumitelnost)
 
 | Kritérium | Název | Úroveň | Stav | Kde a jak / proč ne |
 | --- | --- | --- | --- | --- |
-| 3.1.1 | Language of Page | A | TODO | TODO |
-| 3.1.2 | Language of Parts | AA | TODO | TODO |
-| 3.2.1 | On Focus | A | TODO | TODO |
-| 3.2.2 | On Input | A | TODO | TODO |
-| 3.2.3 | Consistent Navigation | AA | TODO | TODO |
-| 3.2.4 | Consistent Identification | AA | TODO | TODO |
-| 3.2.6 | Consistent Help (nové) | A | TODO | TODO |
-| 3.3.1 | Error Identification | A | TODO | TODO |
-| 3.3.2 | Labels or Instructions | A | TODO | TODO |
-| 3.3.3 | Error Suggestion | AA | TODO | TODO |
-| 3.3.4 | Error Prevention (Legal, Financial, Data) | AA | TODO | TODO |
-| 3.3.7 | Redundant Entry (nové) | A | TODO | TODO |
-| 3.3.8 | Accessible Authentication (Minimum) (nové) | AA | TODO | TODO |
+| 3.1.1 | Language of Page | A | Splněno | V elementu `<html>` je nastaven atribut `lang="cs"` (ověřeno přes WAVE). |
+| 3.1.2 | Language of Parts | AA | Splněno | Cizojazyčné názvy projektů a technologií jsou běžně užívané v češtině, delší cizojazyčné pasáže na stránce nejsou. |
+| 3.2.1 | On Focus | A | Splněno | Zaměření prvku klávesnicí nevyvolá žádnou neočekávanou změnu kontextu ani přesměrování. |
+| 3.2.2 | On Input | A | Nevztahuje se | Na stránce nejsou žádné formulářové vstupy ani ovládací prvky měnící nastavení. |
+| 3.2.3 | Consistent Navigation | AA | Nevztahuje se | Jde o jednostránkovou prezentaci (single-page), navigace se neopakuje napříč více stránkami. |
+| 3.2.4 | Consistent Identification | AA | Splněno | Stejné typy prvků (navigační odkazy, karty projektů, externí odkazy) mají jednotný styl i označení. |
+| 3.2.6 | Consistent Help (nové) | A | Splněno | Kontaktní údaje jsou umístěny na stálém místě v sekci Kontakt na konci stránky. |
+| 3.3.1 | Error Identification | A | Nevztahuje se | Na stránce není žádný formulář, který by vyhodnocoval chyby vstupu. |
+| 3.3.2 | Labels or Instructions | A | Nevztahuje se | Na stránce nejsou žádné formulářové prvky vyžadující popisky. |
+| 3.3.3 | Error Suggestion | AA | Nevztahuje se | Na stránce není žádný formulář s automatickou kontrolou chyb. |
+| 3.3.4 | Error Prevention (Legal, Financial, Data) | AA | Nevztahuje se | Stránka nezpracovává žádné právní, finanční ani uživatelské transakce. |
+| 3.3.7 | Redundant Entry (nové) | A | Nevztahuje se | Na stránce není žádný vícekrokový proces se zadáváním údajů. |
+| 3.3.8 | Accessible Authentication (Minimum) (nové) | AA | Nevztahuje se | Stránka nevyžaduje přihlašování ani ověřování uživatele. |
 
 ### 4 Robust (robustnost)
 
 | Kritérium | Název | Úroveň | Stav | Kde a jak / proč ne |
 | --- | --- | --- | --- | --- |
 | 4.1.2 | Name, Role, Value | A | Splněno | Validní sémantické HTML5 ověřené validátorem W3C (0 chyb, 0 varování). |
-| 4.1.3 | Status Messages | AA | TODO | TODO |
+| 4.1.3 | Status Messages | AA | Nevztahuje se | Stránka negeneruje žádná dynamická stavová hlášení. |
