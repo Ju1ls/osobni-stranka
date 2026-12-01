@@ -1,5 +1,9 @@
 # Julie Šefl – osobní stránka
 
+Moje osobní portfolio, kde představuji své projekty, dovednosti v programování a kontaktní údaje. Stránka je responzivní a splňuje požadavky na přístupnost podle standardu WCAG 2.2 (úroveň AA).
+
+**Nasazená verze:** <https://ju1ls.github.io/osobni-stranka/>
+
 ## Media rules
 
 | Pravidlo (`@media`) | Co se mění a proč |
